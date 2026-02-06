@@ -23,7 +23,7 @@ For this assignment, I have customized the logic to focus on **Cancer Screening*
 ---
 
 ## 📂 Project Structure
-- `knowledge_representation.ipynb`: Notebook with triple-based facts, inference, and clinical query.
+- `facts.ipynb`: Notebook with triple-based facts, inference, and clinical query.
 - `README.md`: Documentation of KR theory and oncology logic.
 
 ## 🚀 How to Run
